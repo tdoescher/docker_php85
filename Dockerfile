@@ -12,7 +12,7 @@ RUN install-php-extensions imagick
 
 RUN cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
   && { \
-    echo 'memory_limit = 1024M'; \
+    echo 'memory_limit = 2048M'; \
     echo 'upload_max_filesize = 50M'; \
     echo 'post_max_size = 50M'; \
     echo 'date.timezone = Europe/Berlin'; \
